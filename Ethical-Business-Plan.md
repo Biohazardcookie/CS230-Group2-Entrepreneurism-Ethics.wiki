@@ -1,4 +1,6 @@
-Item 1: A & B
+
+#Item 1.C1
+
 Welcome to Data Security and Protection (Data Sec for short)! Privacy has always been a major problem when it comes to uploading personal data on the internet. Our goal is to help prevent and secure any personal information sold to any third-party companies that clients find intrusive and a violation of their rights. In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. As technology grows bigger on an exponential scale, security will also have to scale up as well. That's why we in Data Sec are here to protect information that you wouldn't want to hand over to unknown companies that can be used for malicious purposes. You might start asking yourself, how can my data be secured? How can data leaks be prevented? How can I find my lost data? These are questions that we aim to answer.
 
 C1
