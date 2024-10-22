@@ -40,7 +40,7 @@ Data Sec aims to reduce personal data leaks by 20 percent within the first twelv
 
 OKR 4:
 
-Customer satisfaction is a contingent part of our company that is needed to provide a safe and trustworthy service. By keeping a positive universal outlook by our clients, the quality of our work will be guaranteed to secure and prevent data leakage. By establishing higher than an average of 95% positive reviews, we instill a level of confidence and competency that ensures that Data Sec is the best option when it comes to data protection.
+Customer satisfaction is a contingent part of our company that is needed to provide a safe and trustworthy service. By keeping a positive universal outlook by our clients, the quality of our work will be guaranteed to secure and prevent data leakage. By establishing higher than an average of 95% positive reviews for 90% of new clients on a monthly bases, we instill a level of confidence and competency that ensures that Data Sec is the best option when it comes to data protection.
 
 Item 1.C.2 (Metrics)
 
