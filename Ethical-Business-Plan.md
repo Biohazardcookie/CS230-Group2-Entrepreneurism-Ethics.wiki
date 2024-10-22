@@ -21,7 +21,7 @@ As technology grows bigger on an exponential scale, security will also have to s
 Guiding Quesitons: 
 1. How will data being sold behind poeple's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
 
-2. How will AI system unbiasedly report these data leaks in a fair third party manor?
+2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of intrests.
 
 
 Item 1.C.1 (OKRs)
