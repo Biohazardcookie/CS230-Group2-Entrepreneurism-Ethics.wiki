@@ -38,9 +38,7 @@ OKR 3:
 
 Data Sec aims to reduce personal data leaks by 20 percent within the first twelve months of its launch. We will achieve this by performing live analytics where data breaches, such as the dark web, financial data hacks, and medical and identity information leaks, are most prevalent and severe. With our live analytical surveying, users will receive 24/7 updates on potential data leaks and their associated consequences. If any suspicious activity is detected, our customers and corporate partners will have immediate access to all relevant data points regarding the potential breach. Additionally, common suspicious actors will be flagged and reported to the appropriate authorities. We are committed to being the most affordable security platform on the market in today's costly society and we understand sometimes groceries are more important than data leaks. We monitor competitor pricing to guarantee that our customers get equitable access to our services. Data Sec protects people of all ages, ensuring that our services are inclusive and user-friendly for everyone.
 
-OKR 4:
 
-Customer satisfaction is a contingent part of our company that is needed to provide a safe and trustworthy service. By keeping a positive universal outlook by our clients, the quality of our work will be guaranteed to secure and prevent data leakage. By establishing higher than an average of 95% positive reviews for 90% of new clients on a monthly bases, we instill a level of confidence and competency that ensures that Data Sec is the best option when it comes to data protection.
 
 Item 1.C.2 (Metrics)
 
