@@ -11,7 +11,7 @@ Privacy has always been a major problem when it comes to uploading personal data
 
 Idea Origin:
 
- In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. This problem is what drives us forward to help poeple from being used as a profit method to the public.
+ In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. This problem is what drives us forward to help poeple from being used as a profit method to the public. Our members have been affected by data leaks and this drives us even more to help others.
 
 Purpose/Values/Mission: 
 
