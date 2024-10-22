@@ -1,7 +1,7 @@
 
 Item 1.A
 
-Welcome to Data Security and Protection (Data Sec for short)! 
+Data Security and Protection (Data Sec for short)! 
 
 Item 1.B
 
