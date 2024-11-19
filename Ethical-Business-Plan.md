@@ -67,6 +67,8 @@ By doing a direct comparison after each quarter of operation to the amount of da
 
 Data Sec will work closely with each attorney general office to establish a contract and ultimately establish a network of contacts across all attorney general offices of the United States to expedite the transfer of information and catch data breaches early to lessen the extent that sensitive data is being compromised. At the state level, once data is breached Data Sec will gain consent by the authority of the state general as a third party to assist in the audits and investigation of data breach. In order to do so, Data Sec will have to ensure that the customer privacy is in line with the privacy protocols of the attorney general office. With regards to this specific task of tracking out metrics, Data Sec will work closely with the attorney general's office to track the frequency of data breaches and the extent to which the frequency of the attorney general’s list reporting increases or decreases. Data Sec will work to accomplish lowering the rate in which the attorney general reports data breaches by 20 percent, on a state-by-state basis directly using the numbers reported by law from the various attorney generals of the United States.
 
+In this capacity, each list of Data Breaches reported by each of the Attorney Generals of the United states for each state will act as a Key Performance Indicator of our goal. By analyzing the trends of the attorney general’s office list of data breaches and comparing this to the quarterly performance to Data Sec to gauge the metrics behind our progress on a national level and make adjustments by each quarter.
+
 
 Item 1.C.3 (Ethical Impacts/Issues)
 
