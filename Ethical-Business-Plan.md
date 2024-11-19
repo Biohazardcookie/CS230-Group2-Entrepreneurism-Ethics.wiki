@@ -34,7 +34,7 @@ OKR 2:
 
 At the beginning of our start up Data Sec wants to set in place a structured outline. In the first 30 days, we want to find  and identify as many data brokerages/market places we can find. We want to compile a network of locations to search for stolen data. In the next month we will run trails to test our searching software and fix any issues. After 90 days we will launch to the public and begin to leak data. After the first year, we want to reduce the rate of personal data being sold to third-party companies by 15 percent and increase that percentage as we scale the company.
 
-OKR 3: 
+OKR 3 (Daniel): 
 
 Data Sec aims to reduce personal data leaks by 20 percent within the first twelve months of its launch. We will achieve this by performing live analytics where data breaches, such as the dark web, financial data hacks, and medical and identity information leaks, are most prevalent and severe. With our live analytical surveying, users will receive 24/7 updates on potential data leaks and their associated consequences. If any suspicious activity is detected, our customers and corporate partners will have immediate access to all relevant data points regarding the potential breach. Additionally, common suspicious actors will be flagged and reported to the appropriate authorities. Data Sec is committed to being the most affordable security platform on the market in today's costly society and we understand sometimes groceries are more important than data leaks. We monitor competitor pricing to guarantee that our customers get equitable access to our services. Data Sec protects people of all ages, ensuring that our services are inclusive and user-friendly for everyone.
 
@@ -59,19 +59,46 @@ OKR 3 Metrics:
 
  We will track the average time that customers are within a data leak or a possible leak; we will aim for 95% of our customer updates to be within the 60-second time window to ensure that our customers have enough time to act when they are in risk of having their data leaked. Ensuring that we are keeping our customers and partners informed quickly will help us reduce the most data leaks possible. Lastly, to ensure that our users benefit from our platform, we will track customer status and engagement across various demographics and age groups to ensure that our product suits the needs of all of our consumers. Data sec aims to consistently have above 85% of our customers rating our platform as satisfactory. We will look for an inclusivity margin that displays even engagement across age groups; we want all different cohorts of age groups to interact with our platform at least two times a week. Overall, by ensuring we are up-to-date on essential data leak metrics, ensuring our customers are quickly updated about their information, and keeping in mind our customer satisfaction engagement, we will use these metrics every month to ensure that we are being as productive as possible with precise action to reach our goal of 20% reduction in data leaks within our first year.
 
-Item 1.C.3 (Ethicals)
+Item 1.C.3 (Ethical Impacts/Issues)
 
+OKR 1 Ethical Impacts:
+
+*******Still needed*********
+
+
+OKR 2 Ethical Impacts:
+
+*******Still needed*********
+
+
+OKR 3 Ethical Impacts:
 
 Data Sec is aware of the important ethical issues that must be addressed when trying to reach the ambitious goal to reduce data leaks by 20 percent within just one year. Data privacy is our primary concern when it comes to analyzing and gathering data from users who may not know that their information is being monitored. This raises important questions about data transparency. The Cambridge Analytica data misuse case, where millions of people's information was gathered from Facebook without proper consent, is a perfect example of ethical violations that can happen when ethical standards are not the main priority in business practices [1]. Because the misuse of data without knowledge or consent of users led to a decrease of trust with users, Data Sec is actively working to prevent violations that could harm the trust of our users and partners.
 Additionally, Data Sec understands the potential for issues such as the accuracy of reports or false alarms regarding data breaches. When processing large amounts of user data and making thousands of analytical assessments about potential breaches, it is possible to misidentify or falsely report suspicious activity, which could introduce biases into our system. For this reason, we will work endlessly to prevent these errors from leading to the spread of misinformation.
 We aim to offer the most affordable security platform, and because this is usually difficult to do, there may be concerns about the quality of service and the resources available to meet the needs of users who lack high-tech skills. To address this, Data Sec will leverage generative artificial intelligence to cut costs without sacrificing the quality of service. We will ensure that our ambition does not compromise the quality of our product by maintaining high standards with cutting-edge safety implementations and a simpler user interface which allows users of all ages and technical backgrounds to interact easily with our platform and access their important information.
 
+Risk Table:
+
 ![image](https://github.com/user-attachments/assets/2c0e6dd6-07c2-4be2-a885-06ca3096b20a)
+
 Users: Individual users face a high privacy risk because the constant monitoring of their data without consent at each individual stage of monitoring throughout the day and year can raise concerns. Not all actions will receive explicit user consent, but general consent will have to be accepted, which will be outlined in the procedures and policies agreement. As stated, users will face low financial risks since our platform will be the most affordable and will keep associated risks minimal. Additionally, the conflict of interest will be medium, as users may want more privacy, but Data Sec will need to constantly monitor data to ensure that all potential breaches are recorded. Legal risks will be higher because if specific actions are taken without consent, which leads to reputational damage or endangers the customer, there is potential for legal action to be taken.
 Corporate Users: Our corporate users will have a mid-level financial risk because if our platform does not meet their needs, trust and reputation could be impacted. Privacy risks remain low, as data will be monitored and analyzed in a controlled setting with safeguards in place to ensure ethical procedures. However, the conflict of interest remains higher because our corporate partners might want to prioritize profit-driven decisions over safety procedures. Data Sec will ensure that profit is not prioritized over privacy standards. Lastly, legal risk is low because corporate partners will operate under established legal agreements, which protect both sides of this partnership.
 Authorities: Our authority partners will face low financial risk, as operational costs to this department are not high or overburdening. Privacy risks will be mid-level, as authorities may want more direct access to data, but agreements will be put in place to limit that access and ensure that standards are in the best interest of our users. Conflict of interest is low because legal standards will be the most important aspect when collaborating with law enforcement. Lastly, the violation of legal processes carries a slightly higher risk, as there are scenarios where data can be mishandled, potentially violating agreements and leading to possible legal action by Data Sec or our users.
 Data Sec: Financial risk for Data Sec remains high because legal proceedings due to data breaches are costly and can cause financial strain on the company. Privacy risks remain lower as we are collecting and analyzing data with safeguards in place to ensure that our efforts are within ethical guidelines, with our users' best interests in mind, and adhering to our user agreements. The conflict of interest is mid-term because our company will have to maintain intense discipline when balancing the goals of offering an affordable service while also providing high-quality products for users. Lastly, the risk of legal violations will be low, as our user agreements will protect all parties involved, maintaining accountability and data security.
+ 
 
-C4
+Item 1.C.4 (Ethical Safegaurds)
+
+OKR 1 Ethical Safegaurds:
+
+*******Still needed*********
+
+OKR 2 Ethical Safegaurds:
+
+*******Still needed*********
+
+OKR 3 Ethical Safegaurds:
+
 Data Sec is a company that is committed to preventing ethical issues and avoiding violations of key ethical principles by using three strategies that will ensure users' needs are being met with great standards. First, we will adhere to relevant legislation, such as the Biometric Information Privacy Act, to guide our usage and monitoring of sensitive data [2]. The precedent set in cases like Clearview AI and the ACLU of Illinois demonstrates the importance of following these legal frameworks because Clearview's misuse of biometric data resulted in a clear violation and legal action taken against the company, which is made much more possible due to the explicit violation of an already clear law [2]. We will make sure our company remains compliant with data privacy legislation to protect our users and our partners. Secondly, we will establish a detailed user and partner agreement that clearly outlines how we manage and use data for the benefit of our client's safety, which can allow both our customers and staff to have peace of mind that everyone is on the same page. These agreements will make sure that all parties are fully informed and have consented to our policies before any work takes place to protect their private data and to make sure our staff is working with the best interest of the client in mind.
 Lastly, transparency will be a significant standard for our ethical safeguards. We will publicly present how data is collected, used, and monitored within the company so that the public can clearly see how our efforts align with both privacy standards and our ethical values. To grow trust, we will publish these reviews in a publicly accessible online forum so that our users and partners can easily understand and engage with our data policies. Our company will reduce ethical violations against our user data by following legislation, making clear agreements with our valued users, and prioritizing transparency by making sure the public has direct access and knowledge of our business policies.
+
