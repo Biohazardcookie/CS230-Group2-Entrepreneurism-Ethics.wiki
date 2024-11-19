@@ -5,20 +5,20 @@ Data Security and Protection (Data Sec for short)!
 
 Item 1.B
 
-Goal:
+B.1  Goal:
 
 Privacy has always been a major problem when it comes to uploading personal data on the internet. Data Sec's goal is to help prevent and secure any personal information sold to any third-party companies that clients find intrusive and a violation of their rights.
 
-Idea Origin:
+B.2  Idea Origin:
 
  In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. This problem is what drives Data Sec forward to help poeple from being used as a profit method to the public. Our members have been affected by data leaks and this drives Data Sec even more to help others.
 
-Purpose/Values/Mission: 
+B.3  Purpose/Values/Mission: 
 
 As technology grows bigger on an exponential scale, security will also have to scale up as well. That's why Data Sec is here to protect information that you wouldn't want to hand over to unknown companies that can be used for malicious purposes. You might start asking yourself, how can my data be secured? How can data leaks be prevented? How can I find my lost data? These are questions that we aim to answer.
 
 
-Guiding Quesitons: 
+B.4  Guiding Quesitons: 
 1. How will data being sold behind poeple's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
 
 2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of intrests.
