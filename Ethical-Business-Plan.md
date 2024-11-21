@@ -31,11 +31,11 @@ Item 1.C.1 (OKRs)
 
 OKR 1:
 
-Data Sec's first objective is to have a 99% threat detection rate with our I software within the first year. Cyberspace is an ever expanding environment and thus creating a never ending battle between the good guys (us) and bad guys. Data Sec plans on using a large part of profits (at least 35%) in research and development to keep improving our software. To ensure transparency, we will issue weekly reports on our progress. 
+Data Sec's first objective is to have a 99% threat detection rate with our software within the first year. Cyberspace is an ever expanding environment and thus creates a never ending battle between the good guys (us) and bad guys. Data Sec plans on using a large part of our profits (at least 35%) in research and development to keep improving our software. To ensure transparency, we will issue weekly reports on our progress. 
 
 OKR 2: 
 
-At the beginning of our start up Data Sec wants to set in place a structured outline. In the first 30 days, we want to find  and identify as many data brokerages/market places we can find. We want to compile a network of locations to search for stolen data. In the next month we will run trails to test our searching software and fix any issues. After 90 days we will launch to the public and begin to leak data. After the first year, we want to reduce the rate of personal data being sold to third-party companies by 15 percent and increase that percentage as we scale the company.
+At the beginning of our start up Data Sec wants to set in place a structured outline. In the first 30 days, we want to find and identify as many data brokerages/market places we can find. We want to compile a network of locations to search for stolen data. In the next month we will run trails to test our searching software and fix any issues. After 90 days we will launch to the public and begin to leak data. After the first year, we want to reduce the rate of personal data being sold to third-party companies by 15 percent and increase that percentage as we scale the company.
 
 OKR 3 (Daniel): 
 
