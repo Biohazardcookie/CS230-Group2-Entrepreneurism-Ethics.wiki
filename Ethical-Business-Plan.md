@@ -15,15 +15,11 @@ B.2  Idea Origin:
 
 B.3  Purpose/Values/Mission: 
 
-As technology grows bigger on an exponential scale, security will also have to scale up as well. That's why Data Sec is here to protect information that you wouldn't want to hand over to unknown companies that can be used for malicious purposes. You might start asking yourself, how can my data be secured? How can data leaks be prevented? How can I find my lost data? These are questions that we aim to answer.
+As technology grows bigger on an exponential scale, security will also have to scale up as well. That's why Data Sec is here to protect information that you wouldn't want to hand over to unknown companies that can be used for malicious purposes. How would you protect yourself from these threats?
 
 
 B.4  Guiding Questions: 
-1. How will data being sold behind people's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
-
 1. How will data be stored that ensure the safety and protection of client data?
-
-2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of interests.
 
 2. What advantages that our company offer that other competitors do not have?
 
