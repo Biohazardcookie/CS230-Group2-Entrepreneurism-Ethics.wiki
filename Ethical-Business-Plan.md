@@ -21,8 +21,11 @@ As technology grows bigger on an exponential scale, security will also have to s
 B.4  Guiding Quesitons: 
 1. How will data being sold behind poeple's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
 
+1. How will data be stored that ensure the safety and protection of client data?
+
 2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of intrests.
 
+2. What advantages that our company offer that other competitors do not have?
 
 Item 1.C.1 (OKRs)
 
