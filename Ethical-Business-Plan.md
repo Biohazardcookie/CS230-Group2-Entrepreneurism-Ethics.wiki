@@ -7,7 +7,7 @@ Item 1.B
 
 B.1  Goal:
 
-Data Security and Protection is a cybersecurity technology company whose mission is data protection and privacy. In today's world we are our data and in which securing and protecting your personal data means protecting you. We live in the age of computers, in a world driven by technology, and sometimes that technology is used against us. At Data Sec our applications use AI-powered solutions in our cloud-based data encryption protected by our Server-Gated Cryptography that create an unbreakable shield to protect the data of individuals and businesses. We also provide cybersecurity education for businesses wanting to help certify their employees on good security practices while in cyberspace.
+Data Security and Protection is a cybersecurity technology company whose mission is data protection and privacy. In today's world our data is who we are online and in which securing and protecting your personal data means protecting you. We live in the age of computers, in a world driven by technology, and sometimes that technology is used against us. At Data Sec our applications use AI-powered solutions in our cloud-based data encryption protected by our Server-Gated Cryptography that create an unbreakable shield to protect the data of individuals and businesses. We also provide cybersecurity education for businesses wanting to help certify their employees on good security practices while in cyberspace.
 
 B.2  Idea Origin:
 
