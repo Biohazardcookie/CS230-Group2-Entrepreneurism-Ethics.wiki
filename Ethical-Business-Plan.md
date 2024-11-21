@@ -7,23 +7,23 @@ Item 1.B
 
 B.1  Goal:
 
-Privacy has always been a major problem when it comes to uploading personal data on the internet. Data Sec's goal is to help prevent and secure any personal information sold to any third-party companies that clients find intrusive and a violation of their rights.
+Data Security and Protection is a cybersecurity technology company whose mission is data protection and privacy. In today's world we are our data and in which securing and protecting your personal data means protecting you. We live in the age of computers, in a world driven by technology, and sometimes that technology is used against us. At Data Sec our applications use AI-powered solutions in our cloud-based data encryption protected by our Server-Gated Cryptography that create an unbreakable shield to protect the data of individuals and businesses. We also provide cybersecurity education for businesses wanting to help certify their employees on good security practices while in cyberspace.
 
 B.2  Idea Origin:
 
- In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. This problem is what drives Data Sec forward to help poeple from being used as a profit method to the public. Our members have been affected by data leaks and this drives Data Sec even more to help others.
+ In today's age, software are powered by shared information, requiring terabytes of personal data to be sold and distributed to third-party companies in order to keep their software updated and maintained. With such a large amount, leaks and data breaches are likely to occur than ever before, losing companies millions of dollars and exposing vulnerable data for the public to see. This problem is what drives Data Sec forward to help people from being used as a profit method to the public. Our members have been affected by data leaks and this drives Data Sec even more to help others.
 
 B.3  Purpose/Values/Mission: 
 
 As technology grows bigger on an exponential scale, security will also have to scale up as well. That's why Data Sec is here to protect information that you wouldn't want to hand over to unknown companies that can be used for malicious purposes. You might start asking yourself, how can my data be secured? How can data leaks be prevented? How can I find my lost data? These are questions that we aim to answer.
 
 
-B.4  Guiding Quesitons: 
-1. How will data being sold behind poeple's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
+B.4  Guiding Questions: 
+1. How will data being sold behind people's back continue to grow and be even bigger in the new coming age of AI, such as in the year of 2030 or 2040?
 
 1. How will data be stored that ensure the safety and protection of client data?
 
-2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of intrests.
+2. How will AI system unbiasedly report these data leaks in a fair third party manor and will there even exist a non biased way of informing poeple of data leaks without conflict of interests.
 
 2. What advantages that our company offer that other competitors do not have?
 
@@ -108,7 +108,7 @@ Privacy Guards - One safeguards to protect against malicious intentions of your 
 
 OKR 2 Ethical Safeguards:
 
-Clear and Strict Client Guidelines - DataSec is committed to holding a neutral stance towards any competing entities or conflicts. The policies and procedures for working with clients and businesses will be transparent and acted on with integrity to avoid personal and unethical agendas. This will ensure that there is equality among our clients and avoid conflicts of interests from occurring. All clients will be treated equally.
+Clear and Strict Client Guidelines - Data Sec is committed to holding a neutral stance towards any competing entities or conflicts. The policies and procedures for working with clients and businesses will be transparent and acted on with integrity to avoid personal and unethical agendas. This will ensure that there is equality among our clients and avoid conflicts of interests from occurring. All clients will be treated equally.
 
 OKR 3 Ethical Safeguards (Daniel):
 
