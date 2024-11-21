@@ -77,17 +77,15 @@ Item 1.C.3 (Ethical Impacts/Issues)
 
 OKR 1 Ethical Impacts:
 
-*******Still needed*********
-
+Internal breaches - As we are a company that aims to protect you and your sensitive data, one of the main issues that arise is data leaks. Rest assured these types of “violations” like selling, leaking, or other misuses of your data will have safeguards to protect against malicious intentions or negligence on our part . We know that trust can be hard to come by with companies such as Clearview AI, whose illegal unconsented data collection has damaged the image of tech companies but we aim to build back your trust and the protector you can rely on. How your data is monitored and stored is important to you and us, as well as who has accessibility to secure servers. Your data is you and will be treated as such. 
 
 OKR 2 Ethical Impacts:
 
-*******Still needed*********
-
+Conflict of Interest - As we grow our client base is becoming more and more divest. Our clients may include businesses that are competitors or government agencies that need extra help to secure their network. Even though our clients may have different interests, DataSec is committed to fairness among all our clients and promises to protect all equally.
 
 OKR 3 Ethical Impacts (Daniel):
 
-Data Sec is aware of the important ethical issues that must be addressed when trying to reach the ambitious goal to reduce data leaks by 20 percent within just one year. Data privacy is our primary concern when it comes to analyzing and gathering data from users who may not know that their information is being monitored. This raises important questions about data transparency. The Cambridge Analytica data misuse case, where millions of people's information was gathered from Facebook without proper consent, is a perfect example of ethical violations that can happen when ethical standards are not the main priority in business practices [1]. Because the misuse of data without knowledge or consent of users led to a decrease of trust with users, Data Sec is actively working to prevent violations that could harm the trust of our users and partners.
+Privacy - Data Sec is aware of the important ethical issues that must be addressed when trying to reach the ambitious goal to reduce data leaks by 20 percent within just one year. Data privacy is our primary concern when it comes to analyzing and gathering data from users who may not know that their information is being monitored. This raises important questions about data transparency. The Cambridge Analytica data misuse case, where millions of people's information was gathered from Facebook without proper consent, is a perfect example of ethical violations that can happen when ethical standards are not the main priority in business practices [1]. Because the misuse of data without knowledge or consent of users led to a decrease of trust with users, Data Sec is actively working to prevent violations that could harm the trust of our users and partners.
 Additionally, Data Sec understands the potential for issues such as the accuracy of reports or false alarms regarding data breaches. When processing large amounts of user data and making thousands of analytical assessments about potential breaches, it is possible to misidentify or falsely report suspicious activity, which could introduce biases into our system. For this reason, we will work endlessly to prevent these errors from leading to the spread of misinformation.
 We aim to offer the most affordable security platform, and because this is usually difficult to do, there may be concerns about the quality of service and the resources available to meet the needs of users who lack high-tech skills. To address this, Data Sec will leverage generative artificial intelligence to cut costs without sacrificing the quality of service. We will ensure that our ambition does not compromise the quality of our product by maintaining high standards with cutting-edge safety implementations and a simpler user interface which allows users of all ages and technical backgrounds to interact easily with our platform and access their important information.
 
@@ -101,17 +99,18 @@ Authorities: Our authority partners will face low financial risk, as operational
 Data Sec: Financial risk for Data Sec remains high because legal proceedings due to data breaches are costly and can cause financial strain on the company. Privacy risks remain lower as we are collecting and analyzing data with safeguards in place to ensure that our efforts are within ethical guidelines, with our users' best interests in mind, and adhering to our user agreements. The conflict of interest is mid-term because our company will have to maintain intense discipline when balancing the goals of offering an affordable service while also providing high-quality products for users. Lastly, the risk of legal violations will be low, as our user agreements will protect all parties involved, maintaining accountability and data security.
  
 
-Item 1.C.4 (Ethical Safegaurds)
+Item 1.C.4 (Ethical Safeguards)
 
-OKR 1 Ethical Safegaurds:
+OKR 1 Ethical Safeguards:
 
-*******Still needed*********
+Privacy Guards - One safeguards to protect against malicious intentions of your data is our team of employees we call “Privacy Guards” or “ PGs” for short. Our PGs follow all U.S. laws and regulations in regards to how we use and store your data. They will be trained and educated on policies to protect your private data. These employees will be screened, certified and follow all policies that we have in place to create a protected environment. They will also be educated on the standard practices set by the Institute of Electrical and Electronics Engineers(IEEE), the world's largest technical professional organization, and is a trusted source of information on engineering, computing, and technology to help promote the benefits or technology  . They will work in teams of two and rotate teammates every week to ensure all laws and regulations are followed. 
 
-OKR 2 Ethical Safegaurds:
 
-*******Still needed*********
+OKR 2 Ethical Safeguards:
 
-OKR 3 Ethical Safegaurds (Daniel):
+Clear and Strict Client Guidelines - DataSec is committed to holding a neutral stance towards any competing entities or conflicts. The policies and procedures for working with clients and businesses will be transparent and acted on with integrity to avoid personal and unethical agendas. This will ensure that there is equality among our clients and avoid conflicts of interests from occurring. All clients will be treated equally.
+
+OKR 3 Ethical Safeguards (Daniel):
 
 Data Sec is a company that is committed to preventing ethical issues and avoiding violations of key ethical principles by using three strategies that will ensure users' needs are being met with great standards. First, we will adhere to relevant legislation, such as the Biometric Information Privacy Act, to guide our usage and monitoring of sensitive data [2]. The precedent set in cases like Clearview AI and the ACLU of Illinois demonstrates the importance of following these legal frameworks because Clearview's misuse of biometric data resulted in a clear violation and legal action taken against the company, which is made much more possible due to the explicit violation of an already clear law [2]. We will make sure our company remains compliant with data privacy legislation to protect our users and our partners. Secondly, we will establish a detailed user and partner agreement that clearly outlines how we manage and use data for the benefit of our client's safety, which can allow both our customers and staff to have peace of mind that everyone is on the same page. These agreements will make sure that all parties are fully informed and have consented to our policies before any work takes place to protect their private data and to make sure our staff is working with the best interest of the client in mind.
 Lastly, transparency will be a significant standard for our ethical safeguards. We will publicly present how data is collected, used, and monitored within the company so that the public can clearly see how our efforts align with both privacy standards and our ethical values. To grow trust, we will publish these reviews in a publicly accessible online forum so that our users and partners can easily understand and engage with our data policies. Our company will reduce ethical violations against our user data by following legislation, making clear agreements with our valued users, and prioritizing transparency by making sure the public has direct access and knowledge of our business policies.
